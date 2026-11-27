@@ -5,7 +5,7 @@
 
 The **frontend** of my SabzLearn clone — a complete RTL Persian e-learning storefront built with **vanilla JavaScript ES6 modules**: no framework, no build step, no dependencies. Every page, every component and every API call is hand-written and understandable line by line.
 
-> 🇮🇷 توضیحات فارسی: [README-fa.md](README-fa.md)
+> <img src="assets/shir-o-khorshid.svg" width="28" alt="Shir-o-Khorshid" valign="middle"> توضیحات فارسی: [README-fa.md](README-fa.md)
 
 <p align="center"><img src="docs/screenshots/home.png" alt="home page" width="720"></p>
 
@@ -57,4 +57,4 @@ The frontend is my public portfolio — I want employers and other developers to
 
 ## License
 
-MIT — see [LICENSE](LICENSE). Author: Farbod ([@pixel24-0](https://github.com/pixel24-0)).
+MIT — see [LICENSE](LICENSE). Project: **Sabzlearn Frontend**.

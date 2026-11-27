@@ -2,7 +2,7 @@
 
 The complete **Django 5 backend** behind the [sabzlearn-frontend](https://github.com/pixel24-0/sabzlearn-frontend) storefront. It is **not in this public repository** — it is sold privately and **delivered to the buyer after purchase**.
 
-> 🇮🇷 نسخه فارسی پایین همین فایل.
+> <img src="../assets/shir-o-khorshid.svg" width="28" alt="Shir-o-Khorshid" valign="middle"> نسخه فارسی پایین همین فایل.
 
 ---
 
@@ -43,7 +43,7 @@ One purchase = one project licence: use it for your own store or your client's p
 
 ---
 
-# 🇮🇷 بک‌اند سبزلرن — برای فروش (۱۰ دلار)
+# <img src="../assets/shir-o-khorshid.svg" width="28" alt="Shir-o-Khorshid" valign="middle"> بک‌اند سبزلرن — برای فروش (۱۰ دلار)
 
 بک‌اند کامل **Django 5** پشت فروشگاه [sabzlearn-frontend](https://github.com/pixel24-0/sabzlearn-frontend). این کد **در ریپوی عمومی نیست** — خصوصی فروخته می‌شه و **بعد از خرید تحویل خریدار داده می‌شه**.
 
