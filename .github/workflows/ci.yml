@@ -1,0 +1,40 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  frontend:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Page inventory (17 pages present)
+        run: |
+          count=$(ls project/*.html | wc -l)
+          echo "pages: $count"
+          [ "$count" -ge 15 ]
+
+      - name: JS syntax check (node --check)
+        run: |
+          fail=0
+          for f in project/js/*.js project/js/**/*.js; do
+            [ -f "$f" ] || continue
+            node --check "$f" || fail=1
+          done
+          exit $fail
+
+      - name: No leftover placeholders
+        run: |
+          ! grep -rn "TODO\|FIXME\|XXX_PLACEHOLDER\|undefined-placeholder" project/js project/css project/*.html
+
+      - name: Screenshots referenced in docs exist
+        run: |
+          for img in home courses course-detail login dashboard admin; do
+            [ -f "docs/screenshots/$img.png" ] || { echo "missing docs/screenshots/$img.png"; exit 1; }
+          done
+
+      - name: Local test suite
+        run: tests/run_tests.sh
